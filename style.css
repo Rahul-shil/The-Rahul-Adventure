@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap');
+:root{--navy:#142d4e;--gold:#ffd166;--cream:#fff8e8;--ink:#18324e}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Nunito,system-ui,sans-serif;background:linear-gradient(135deg,#10243d,#1d4564);color:var(--cream)}
+body{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:18px}
+.app{width:min(1120px,100%)}
+.topbar{display:flex;align-items:center;gap:13px;padding:4px 2px 16px}
+.brand-mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#ffdc82,#f4a93b);color:#18324e;display:grid;place-items:center;font-weight:900;font-size:19px;box-shadow:0 5px 0 #b76d2c}
+.brand-name{font-size:clamp(15px,2.5vw,23px);font-weight:900;letter-spacing:1.4px}
+.brand-tag{font-size:12px;color:#c7d9e7;letter-spacing:.4px}
+.icon-btn{margin-left:auto;border:1px solid #ffffff40;background:#ffffff12;color:white;border-radius:12px;padding:9px 13px;font:800 14px Nunito;cursor:pointer}
+.game-shell{background:#f9e8c6;padding:12px;border-radius:23px;box-shadow:0 18px 50px #07172780}
+.hud{display:flex;justify-content:space-between;gap:10px;padding:2px 8px 10px;color:var(--ink)}
+.hud-item{display:flex;flex-direction:column;gap:1px;min-width:72px}
+.hud-item small{font-size:10px;font-weight:900;letter-spacing:1.2px;color:#7b8790}
+.hud-item strong{font-size:20px;font-weight:900}
+.stage-wrap{position:relative;overflow:hidden;border-radius:15px;background:#91d9e8;line-height:0}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;touch-action:manipulation}
+.overlay{position:absolute;inset:0;display:grid;place-items:center;padding:14px;background:linear-gradient(90deg,#142d4e35,#142d4e15)}
+.hidden{display:none!important}
+.panel{width:min(470px,94%);text-align:center;line-height:1.35;padding:clamp(16px,3vw,28px);border:2px solid #fff9;background:#fff8e9ed;color:var(--ink);border-radius:22px;box-shadow:0 12px 30px #15345140;backdrop-filter:blur(5px)}
+.eyebrow{font-size:10px;letter-spacing:2.5px;font-weight:900;color:#b47725}
+h1{font-size:clamp(27px,5vw,48px);line-height:.98;margin:9px 0;color:#193a5b;font-weight:1000;letter-spacing:-1px}
+h1 span{color:#e58c2d}
+h2{font-size:clamp(28px,5vw,42px);margin:8px 0;color:#d65e42}
+.subtitle{margin:8px 0 15px;color:#53697b;font-weight:800;font-size:clamp(12px,2vw,15px)}
+.hero-badge{display:inline-block;background:#ffdf91;color:#76501c;border-radius:99px;padding:6px 12px;font-size:10px;font-weight:900;letter-spacing:1px;margin:0 0 15px}
+.primary-btn,.secondary-btn{border:0;border-radius:13px;padding:13px 20px;font:900 14px Nunito;cursor:pointer;transition:transform .15s,filter .15s}
+.primary-btn{display:block;width:min(280px,100%);margin:0 auto;background:linear-gradient(180deg,#ffc95f,#f2a33b);color:#533511;box-shadow:0 5px 0 #c77b2c}
+.primary-btn span{padding-left:9px;font-size:18px}
+.primary-btn:active,.secondary-btn:active,.jump-btn:active{transform:translateY(2px);filter:brightness(.96)}
+.secondary-btn{margin-top:10px;background:#dce8ed;color:#23445e}
+.controls-hint{font-size:10px;color:#657987;font-weight:800;margin:14px 0 9px}
+.dedication{border-top:1px solid #d8d3c7;padding-top:9px;font-size:11px;color:#62717b}
+.dedication i{color:#9a6c34}
+.panel.compact{width:min(390px,94%)}
+.result-line{display:flex;justify-content:space-between;border-top:1px solid #e4ddcf;padding:8px 3px;font-size:12px;font-weight:800;color:#647584}
+.result-line strong{color:#183b5b;font-size:16px}
+.pause-btn{position:absolute;right:12px;top:12px;width:38px;height:38px;border:0;border-radius:12px;background:#153a59cc;color:white;font-size:18px;font-weight:900;cursor:pointer}
+.mobile-controls{display:flex;align-items:center;justify-content:center;gap:14px;color:#627587;padding:10px 4px 0;font-size:11px;font-weight:800}
+.jump-btn{border:0;border-radius:11px;background:#f4b84e;color:#543815;font:900 12px Nunito;padding:10px 18px;box-shadow:0 3px 0 #c77b2c;cursor:pointer}
+footer{display:flex;justify-content:space-between;gap:10px;padding:13px 3px 0;color:#b6cbd9;font-size:10px;font-weight:800;letter-spacing:.4px}
+@media(max-width:600px){body{padding:9px}.game-shell{padding:7px;border-radius:17px}.topbar{padding-bottom:10px}.brand-mark{width:41px;height:41px}.brand-tag{font-size:10px}.hud-item strong{font-size:17px}.hud-item small{font-size:9px}.mobile-controls{flex-direction:column;gap:8px}.jump-btn{width:100%;padding:12px}footer{font-size:8px}.panel{padding:13px}.controls-hint{font-size:9px}}
+@media(hover:hover) and (pointer:fine){.mobile-controls{opacity:.75}}
+
+/* Rahul's custom hero artwork */
+.hero-intro{display:flex;align-items:center;justify-content:center;gap:10px;margin:2px auto 10px;padding:7px 12px;width:min(310px,100%);border-radius:15px;background:#e9f2f5;border:1px solid #d5e3e8;text-align:left}
+.hero-intro img{width:54px;height:66px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 3px 2px #203b4a35)}
+.hero-intro span{display:flex;flex-direction:column;gap:3px}
+.hero-intro b{font-size:11px;letter-spacing:1px;color:#b47725}
+.hero-intro small{font-size:11px;font-weight:800;color:#53697b}
+.hud{flex-wrap:wrap}
+@media(max-width:600px){.hero-intro{margin:0 auto 7px;padding:4px 9px}.hero-intro img{width:42px;height:52px}.hero-intro small{font-size:9px}}
