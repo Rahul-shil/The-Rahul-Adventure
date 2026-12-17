@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142d4e">
+  <meta name="description" content="The Rahul Adventure — a cartoon runner game by Rahul Shill.">
+  <title>The Rahul Adventure</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="topbar">
+      <div class="brand-mark">RA</div>
+
+      <div class="brand-copy">
+        <div class="brand-name">THE RAHUL ADVENTURE</div>
+        <div class="brand-tag">Every Adventure Begins with a Dream</div>
+      </div>
+
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">
+        ♫ <span>ON</span>
+      </button>
+    </header>
+
+    <section class="game-shell">
+
+      <div class="hud">
+        <div class="hud-item">
+          <small>SCORE</small>
+          <strong id="score">00000</strong>
+        </div>
+
+        <div class="hud-item">
+          <small>COINS</small>
+          <strong>🪙 <span id="coins">0</span></strong>
+        </div>
+
+        <div class="hud-item">
+          <small>LEVEL</small>
+          <strong id="level">1</strong>
+        </div>
+
+        <div class="hud-item">
+          <small>BEST</small>
+          <strong id="best">00000</strong>
+        </div>
+      </div>
+
+      <div class="stage-wrap">
+
+        <canvas
+          id="game"
+          width="960"
+          height="540"
+          aria-label="The Rahul Adventure game">
+        </canvas>
+
+        <section id="overlay" class="overlay">
+          <div class="panel">
+
+            <div class="eyebrow">A WORLD OF ADVENTURE</div>
+
+            <div class="hero-intro">
+              <img src="assets/rahul-hero.png" alt="Cartoon Rahul, the game hero">
+
+              <span>
+                <b>MEET YOUR HERO</b>
+                <small>Rahul is ready for the adventure!</small>
+              </span>
+            </div>
+
+            <h1>
+              THE RAHUL<br>
+              <span>ADVENTURE</span>
+            </h1>
+
+            <p class="subtitle">
+              Run • Jump • Collect • Explore
+            </p>
+
+            <div class="hero-badge">
+              ✦ THE JOURNEY STARTS HERE ✦
+            </div>
+
+            <button id="startBtn" class="primary-btn">
+              START ADVENTURE <span>➜</span>
+            </button>
+
+            <p class="controls-hint">
+              PC: SPACE / ↑ to jump &nbsp; • &nbsp;
+              Mobile: TAP to jump
+            </p>
+
+            <div class="dedication">
+              Created by <b>Rahul Shill</b><br>
+              <i>Dedicated to my Father</i>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="gameOver" class="overlay hidden">
+          <div class="panel compact">
+
+            <div class="eyebrow">ADVENTURE PAUSED</div>
+
+            <h2>GAME OVER</h2>
+
+            <p class="subtitle">
+              Every great adventurer tries again.
+            </p>
+
+            <div class="result-line">
+              YOUR SCORE <strong id="finalScore">0</strong>
+            </div>
+
+            <div class="result-line">
+              COINS COLLECTED <strong id="finalCoins">0</strong>
+            </div>
+
+            <button id="restartBtn" class="primary-btn">
+              TRY AGAIN <span>↻</span>
+            </button>
+
+            <button id="homeBtn" class="secondary-btn">
+              MAIN MENU
+            </button>
+
+          </div>
+        </section>
+
+        <button
+          id="pauseBtn"
+          class="pause-btn hidden"
+          aria-label="Pause game">
+          Ⅱ
+        </button>
+
+      </div>
+
+      <div class="mobile-controls">
+        <button id="jumpBtn" class="jump-btn">
+          JUMP ↑
+        </button>
+
+        <span>
+          Tap the screen or press SPACE to jump
+        </span>
+      </div>
+
+    </section>
+
+    <footer>
+      <span>© 2026 THE RAHUL ADVENTURE</span>
+      <span>Designed & Developed by Rahul Shill</span>
+    </footer>
+
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

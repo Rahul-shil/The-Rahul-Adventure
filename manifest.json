@@ -1,0 +1,11 @@
+{
+  "name": "The Rahul Adventure",
+  "short_name": "Rahul Adventure",
+  "description": "A cartoon adventure runner game by Rahul Shill.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#142d4e",
+  "theme_color": "#142d4e",
+  "orientation": "landscape",
+  "icons": []
+}
